@@ -34,13 +34,13 @@
 <!-- LIVE_ACTIVITY:START -->
 | System | Stack | Latest Commit | Updated |
 | :--- | :--- | :--- | :--- |
+| **[AttributionIQ](https://github.com/sahil0017/AttributionIQ)** | `Java` | Honour X-Forwarded headers so Swagger uses https behind Railway | `2026-12-01` |
+| **[HealthAgentApp](https://github.com/sahil0017/HealthAgentApp)** | `Go` | Fix Railway web API connectivity | `2026-12-01` |
 | **[Nexora](https://github.com/sahil0017/Nexora)** | `TypeScript` | feat(health): wire Sync & Run ML to backend DB feature ingest a… | `2026-11-29` |
-| **[HealthAgentApp](https://github.com/sahil0017/HealthAgentApp)** | `Go` | Fix Railway web API connectivity | `2026-11-24` |
 | **[Systera](https://github.com/sahil0017/Systera)** | `Go` | fix(auth,web,lens): direct AWS auto-bootstrap on /v1/auth/*-boo… | `2026-11-19` |
 | **[LIFEOS](https://github.com/sahil0017/LIFEOS)** | `TypeScript` | docs: add badges and Mermaid architecture diagram to README | `2026-11-19` |
-| **[LowLevelDesign](https://github.com/sahil0017/LowLevelDesign)** | `Java` | docs: add repository README | `2026-11-19` |
 
-<sub>Auto-updated every 6 hours via GitHub Actions · Last sync: `2026-11-30 18:12 UTC`</sub>
+<sub>Auto-updated every 6 hours via GitHub Actions · Last sync: `2026-12-01 13:59 UTC`</sub>
 <!-- LIVE_ACTIVITY:END -->
 
 ---
