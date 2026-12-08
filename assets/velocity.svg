@@ -28,7 +28,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.0s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.0s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="57.0" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-24</text>
+      <text x="57.0" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-25</text>
       
     </g>
     <g>
@@ -36,7 +36,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.06s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.06s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="106.7" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-25</text>
+      <text x="106.7" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-26</text>
       
     </g>
     <g>
@@ -44,7 +44,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.12s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.12s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="156.4" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-26</text>
+      <text x="156.4" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-27</text>
       
     </g>
     <g>
@@ -52,7 +52,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.18s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.18s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="206.1" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-27</text>
+      <text x="206.1" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-28</text>
       
     </g>
     <g>
@@ -60,7 +60,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.24s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.24s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="255.8" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-28</text>
+      <text x="255.8" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-29</text>
       
     </g>
     <g>
@@ -68,7 +68,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.3s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.3s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="305.5" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-29</text>
+      <text x="305.5" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-30</text>
       
     </g>
     <g>
@@ -76,7 +76,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.36s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.36s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="355.2" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">11-30</text>
+      <text x="355.2" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-01</text>
       
     </g>
     <g>
@@ -84,7 +84,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.42s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.42s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="404.8" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-01</text>
+      <text x="404.8" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-02</text>
       
     </g>
     <g>
@@ -92,7 +92,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.48s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.48s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="454.5" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-02</text>
+      <text x="454.5" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-03</text>
       
     </g>
     <g>
@@ -100,7 +100,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.54s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.54s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="504.2" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-03</text>
+      <text x="504.2" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-04</text>
       
     </g>
     <g>
@@ -108,7 +108,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.6s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.6s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="553.9" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-04</text>
+      <text x="553.9" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-05</text>
       
     </g>
     <g>
@@ -116,7 +116,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.66s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.66s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="603.6" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-05</text>
+      <text x="603.6" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-06</text>
       
     </g>
     <g>
@@ -124,7 +124,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.72s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.72s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="653.3" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-06</text>
+      <text x="653.3" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-07</text>
       
     </g>
     <g>
@@ -132,7 +132,7 @@
         <animate attributeName="height" from="0" to="4.0" dur="0.9s" begin="0.78s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         <animate attributeName="y" from="198" to="194.0" dur="0.9s" begin="0.78s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
       </rect>
-      <text x="703.0" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-07</text>
+      <text x="703.0" y="216" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">12-08</text>
       
     </g>
 
@@ -146,7 +146,7 @@
     <g transform="translate(0, 28)">
       <rect width="180" height="74" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
       <text x="14" y="25" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5">COMMITS (30D)</text>
-      <text x="14" y="56" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="700">138</text>
+      <text x="14" y="56" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="700">126</text>
     </g>
 
     <g transform="translate(196, 28)">
@@ -168,5 +168,5 @@
     </g>
   </g>
 
-  <text x="1164" y="238" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10">Computed from live commit logs · 2026-12-07 18:22 UTC</text>
+  <text x="1164" y="238" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10">Computed from live commit logs · 2026-12-08 09:37 UTC</text>
 </svg>
