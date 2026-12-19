@@ -40,7 +40,7 @@
 | **[AttributionIQ](https://github.com/sahil0017/AttributionIQ)** | `Java` | Honour X-Forwarded headers so Swagger uses https behind Railway | `2026-12-01` |
 | **[Systera](https://github.com/sahil0017/Systera)** | `Go` | fix(auth,web,lens): direct AWS auto-bootstrap on /v1/auth/*-boo… | `2026-11-19` |
 
-<sub>Auto-updated every 6 hours via GitHub Actions · Last sync: `2026-12-19 11:25 UTC`</sub>
+<sub>Auto-updated every 6 hours via GitHub Actions · Last sync: `2026-12-19 16:27 UTC`</sub>
 <!-- LIVE_ACTIVITY:END -->
 
 ---
