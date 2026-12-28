@@ -34,13 +34,13 @@
 <!-- LIVE_ACTIVITY:START -->
 | System | Stack | Latest Commit | Updated |
 | :--- | :--- | :--- | :--- |
+| **[Nexora](https://github.com/sahil0017/Nexora)** | `TypeScript` | feat(health): wire Sync & Run ML to backend DB feature ingest a… | `2026-12-27` |
 | **[aurex](https://github.com/sahil0017/aurex)** | `Go` | Fix two ways in which readers could see old pages | `2026-12-27` |
 | **[HealthAgentApp](https://github.com/sahil0017/HealthAgentApp)** | `Go` | Fix Railway web API connectivity | `2026-12-22` |
-| **[Nexora](https://github.com/sahil0017/Nexora)** | `TypeScript` | feat(health): wire Sync & Run ML to backend DB feature ingest a… | `2026-12-20` |
 | **[avefold-profile-card](https://github.com/sahil0017/avefold-profile-card)** | `JavaScript` | Fix unstyled card back by merging flip CSS, sizing SVGs, and bu… | `2026-12-19` |
 | **[AttributionIQ](https://github.com/sahil0017/AttributionIQ)** | `Java` | Honour X-Forwarded headers so Swagger uses https behind Railway | `2026-12-01` |
 
-<sub>Auto-updated every 6 hours via GitHub Actions · Last sync: `2026-12-27 21:50 UTC`</sub>
+<sub>Auto-updated every 6 hours via GitHub Actions · Last sync: `2026-12-28 04:31 UTC`</sub>
 <!-- LIVE_ACTIVITY:END -->
 
 ---
