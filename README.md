@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/sahil0017/Systera"><img src="https://img.shields.io/badge/Flagship-Systera-0EA5E9?style=for-the-badge&logo=go&logoColor=white" alt="Systera" /></a>
+  <a href="https://hub.docker.com/r/sahil0012/aurex"><img src="https://img.shields.io/badge/Docker-AUREX-F59E0B?style=for-the-badge&logo=docker&logoColor=white" alt="AUREX on Docker Hub" /></a>
   <a href="https://dusmzcwbbwktl.cloudfront.net"><img src="https://img.shields.io/badge/Live-CareerPilot%20AI-6366F1?style=for-the-badge&logo=amazonaws&logoColor=white" alt="CareerPilot AI Live" /></a>
   <a href="https://frontend-production-22b1.up.railway.app"><img src="https://img.shields.io/badge/Live-AttributionIQ-10B981?style=for-the-badge&logo=springboot&logoColor=white" alt="AttributionIQ Live" /></a>
   <a href="https://github.com/sahil0017/SYNTRIX/releases"><img src="https://img.shields.io/badge/macOS-SYNTRIX%20DMG-1E293B?style=for-the-badge&logo=apple&logoColor=white" alt="SYNTRIX Release" /></a>
@@ -34,13 +35,13 @@
 <!-- LIVE_ACTIVITY:START -->
 | System | Stack | Latest Commit | Updated |
 | :--- | :--- | :--- | :--- |
+| **[aurex](https://github.com/sahil0017/aurex)** | `Go` | A web page for the database, in the Docker image; version 0.7.0 | `2026-12-28` |
 | **[Nexora](https://github.com/sahil0017/Nexora)** | `TypeScript` | feat(health): wire Sync & Run ML to backend DB feature ingest a… | `2026-12-27` |
-| **[aurex](https://github.com/sahil0017/aurex)** | `Go` | Fix two ways in which readers could see old pages | `2026-12-27` |
 | **[HealthAgentApp](https://github.com/sahil0017/HealthAgentApp)** | `Go` | Fix Railway web API connectivity | `2026-12-22` |
 | **[avefold-profile-card](https://github.com/sahil0017/avefold-profile-card)** | `JavaScript` | Fix unstyled card back by merging flip CSS, sizing SVGs, and bu… | `2026-12-19` |
 | **[AttributionIQ](https://github.com/sahil0017/AttributionIQ)** | `Java` | Honour X-Forwarded headers so Swagger uses https behind Railway | `2026-12-01` |
 
-<sub>Auto-updated every 6 hours via GitHub Actions · Last sync: `2026-12-28 04:31 UTC`</sub>
+<sub>Auto-updated every 6 hours via GitHub Actions · Last sync: `2026-12-28 06:28 UTC`</sub>
 <!-- LIVE_ACTIVITY:END -->
 
 ---
@@ -53,6 +54,12 @@
 | :--- | :--- | :--- | :--- |
 | **[Systera](https://github.com/sahil0017/Systera)** | Autonomous engineering intelligence platform that investigates products, designs HLD/LLD graphs, simulates behavior, adversarially reviews designs, and compiles artifacts. | `Go` · `PostgreSQL RLS` · `NATS JetStream` · `React/TS` · `Chrome MV3` · `Helm` | [Repo](https://github.com/sahil0017/Systera) |
 | **[JobIntelligenceAgent](https://github.com/sahil0017/JobIntelligenceAgent)** *(CareerPilot AI)* | Agentic job-intelligence & autonomous career command center with evidence-backed matching and human-in-the-loop Step Functions apply sagas. | `Go` · `FastAPI` · `LangGraph` · `React 19` · `AWS Free Tier` (`DynamoDB`, `Bedrock`) | [Repo](https://github.com/sahil0017/JobIntelligenceAgent) · [Live](https://dusmzcwbbwktl.cloudfront.net) |
+
+### Databases & Agent Infrastructure
+
+| System | Architectural Summary | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[AUREX](https://github.com/sahil0017/aurex)** *(early preview)* | Embedded database for AI agents that stores claims with their evidence, marks conclusions stale when their basis changes, and adds branches, resumable tasks, and typed records queried in AQL or SQL. | `Go` · `Crash-safe storage engine` · `MCP` · `SQL` · `Docker` · `macOS app` | [Repo](https://github.com/sahil0017/aurex) · [Docker Hub](https://hub.docker.com/r/sahil0012/aurex) |
 
 ### Edge, Desktop & Personal Intelligence Platforms
 

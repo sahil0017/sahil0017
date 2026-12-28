@@ -4,7 +4,7 @@ Smart GitHub Profile Auto-Updater for @sahil0017.
 Fetches live repository telemetry, deployment health, and commit velocity
 from the GitHub API, generates three animated SVG dashboards:
   - assets/telemetry.svg       (Portfolio KPIs & animated language bars)
-  - assets/systems-status.svg  (8-system live mission-control status grid)
+  - assets/systems-status.svg  (live mission-control status grid)
   - assets/velocity.svg        (14-day animated commit velocity & cadence)
 and refreshes the LIVE_ACTIVITY section in README.md.
 """
@@ -54,6 +54,13 @@ FLAGSHIP_SPECS = [
         "role": "Agentic Career Command Center",
         "probe_url": "https://dusmzcwbbwktl.cloudfront.net",
         "badge_default": "AWS LIVE",
+    },
+    {
+        "repo": "aurex",
+        "label": "AUREX",
+        "role": "Embedded Database for AI Agents",
+        "probe_url": None,
+        "badge_default": "EARLY PREVIEW",
     },
     {
         "repo": "Nexora",
@@ -235,8 +242,8 @@ def build_systems_status_svg(
     repo_map: dict[str, dict], synced_utc: str
 ) -> str:
     cards = []
-    cols = 4
-    card_w = 272
+    cols = 3
+    card_w = 368
     card_h = 104
     gap_x = 16
     gap_y = 16
@@ -282,9 +289,12 @@ def build_systems_status_svg(
         )
 
     cards_markup = "\n".join(cards)
-    return f"""<svg width="1200" height="306" viewBox="0 0 1200 306" fill="none" xmlns="http://www.w3.org/2000/svg">
+    total = len(FLAGSHIP_SPECS)
+    rows = (total + cols - 1) // cols
+    height = start_y + rows * (card_h + gap_y) + 8
+    return f"""<svg width="1200" height="{height}" viewBox="0 0 1200 {height}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="sBg" x1="0" y1="0" x2="1200" y2="306" gradientUnits="userSpaceOnUse">
+    <linearGradient id="sBg" x1="0" y1="0" x2="1200" y2="{height}" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#070C17"/>
       <stop offset="100%" stop-color="#0D1628"/>
     </linearGradient>
@@ -301,13 +311,13 @@ def build_systems_status_svg(
     }}
   </style>
 
-  <rect width="1200" height="306" rx="14" fill="url(#sBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect width="1200" height="{height}" rx="14" fill="url(#sBg)" stroke="#1E293B" stroke-width="1.5"/>
   <text x="32" y="34" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="700" letter-spacing="0.9">FLAGSHIP SYSTEMS MISSION CONTROL · LIVE HEALTH &amp; DEPLOYMENT MATRIX</text>
-  <text x="1168" y="34" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">8 / 8 SYSTEMS OPERATIONAL</text>
+  <text x="1168" y="34" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">{total} FLAGSHIP SYSTEMS</text>
 
 {cards_markup}
 
-  <text x="1168" y="294" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10">HTTP health probes + GitHub API sync · {html.escape(synced_utc)}</text>
+  <text x="1168" y="{height - 12}" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10">HTTP health probes + GitHub API sync · {html.escape(synced_utc)}</text>
 </svg>
 """
 
