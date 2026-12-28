@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/sahil0017/Systera"><img src="https://img.shields.io/badge/Flagship-Systera-0EA5E9?style=for-the-badge&logo=go&logoColor=white" alt="Systera" /></a>
-  <a href="https://hub.docker.com/r/sahil0012/aurex"><img src="https://img.shields.io/badge/Docker-AUREX-F59E0B?style=for-the-badge&logo=docker&logoColor=white" alt="AUREX on Docker Hub" /></a>
+  <a href="https://github.com/sahil0017/aurex"><img src="https://img.shields.io/badge/Flagship-AUREX-F59E0B?style=for-the-badge&logo=go&logoColor=white" alt="AUREX" /></a>
   <a href="https://dusmzcwbbwktl.cloudfront.net"><img src="https://img.shields.io/badge/Live-CareerPilot%20AI-6366F1?style=for-the-badge&logo=amazonaws&logoColor=white" alt="CareerPilot AI Live" /></a>
   <a href="https://frontend-production-22b1.up.railway.app"><img src="https://img.shields.io/badge/Live-AttributionIQ-10B981?style=for-the-badge&logo=springboot&logoColor=white" alt="AttributionIQ Live" /></a>
   <a href="https://github.com/sahil0017/SYNTRIX/releases"><img src="https://img.shields.io/badge/macOS-SYNTRIX%20DMG-1E293B?style=for-the-badge&logo=apple&logoColor=white" alt="SYNTRIX Release" /></a>
